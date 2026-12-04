@@ -91,6 +91,4 @@ Bien que cette page soit destinée à s’interroger sur l’usage et les apport
 
 - **[La médaille Fields](https://fr.wikipedia.org/wiki/Médaille_Fields)** : médaille équivalente au prix Nobel pour les mathématiques.
 
-- **[L'hypothèse de Riemann](https://fr.wikipedia.org/wiki/Hypothèse_de_Riemann)** :  conjecture formulée en 1859 par le mathématicien allemand Bernhard Riemann, selon laquelle les zéros non triviaux de la fonction zêta de Riemann ont tous une partie réelle égale à 1/2. ★
-
--  
+- **[L'hypothèse de Riemann](https://fr.wikipedia.org/wiki/Hypothèse_de_Riemann)** :  conjecture formulée en 1859 par le mathématicien allemand Bernhard Riemann, selon laquelle les zéros non triviaux de la fonction zêta de Riemann ont tous une partie réelle égale à 1/2. ★ 
