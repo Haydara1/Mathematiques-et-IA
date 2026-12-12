@@ -19,7 +19,7 @@ Fichier à destination des étudiants et personnels pour le débat de mathémati
     - [Articles, Essais & Textes de référence](#articles-essais--textes-de-référence)
         - [Textes fondamentaux & Manifestes](#textes-fondamentaux--manifestes-)
         - [Articles](#articles)
-    - [Projets, outils, et vocabulaire](#-projets-outils-et-vocabulaire)
+    - [Projets, outils, et vocabulaire](#projets-outils-et-vocabulaire)
 
 ## Pistes de débat:
 
