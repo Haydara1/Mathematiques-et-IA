@@ -6,9 +6,10 @@ Fichier à destination des étudiants et personnels pour le débat de mathémati
 
 > Les machines calculent vite, les humains donnent un sens.
 
-- [Pistes de débats](#pistes-de-débats)
+- [Pistes de débat](#pistes-de-débat)
     - [Je suis pour l'IA](#je-suis-pour-lia)
     - [Je suis contre l'IA](#je-suis-contre-lia)
+    - [Thématiques](#thématiques)
 - [Être informé](#être-informé)
     - [Sites à consulter](#sites-à-consulter)
     - [Interviews](#interviews)
@@ -20,19 +21,31 @@ Fichier à destination des étudiants et personnels pour le débat de mathémati
         - [Articles](#articles)
     - [Projets, outils, et vocabulaire](#-projets-outils-et-vocabulaire)
 
-## Pistes de débats:
+## Pistes de débat:
 
 ### Je suis pour l'IA:
 
 - L'IA est un outil comme n'importe quel autre outil.
   
-- 
+- Progrès scientifique et médical plus rapide.
+
+- Analyse de Big Data, ce qui rend la prise de décision plus facile.
 
 ### Je suis contre l'IA:
 
 - Les preuves rédigées par l'IA ne sont pas compréhensibles.
 
 - L'IA a privé les mathématiciens de la beauté de la recherche.
+
+- L'IA utilise des données protégées par le droit d'auteur.
+
+### Thématiques:
+
+- La recherche et l'enseignement.
+
+- Les risques de l'IA.
+
+- Le développement de nouveaux métiers.
 
 ## Être informé:
 
@@ -41,6 +54,8 @@ Fichier à destination des étudiants et personnels pour le débat de mathémati
 - [Les publications de OpenAI](https://github.com/openai/math). ★
 
 - [Vérficiation Lean de l'hypothèse de Riemann](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/). ★
+
+- [Site contenant les problèmes d'Erdös et leur statut](https://erdosproblemaday.com).
 
 
 ### Interviews:
